@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "local.moon",
+  "name": "Moon Phase",
+  "version": "1.0.0",
+  "author": "local",
+  "description": "Tracks the lunar cycle offline",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Moon Phase",
+    "description": "Current illumination and upcoming full and new moons",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

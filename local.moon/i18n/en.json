@@ -1,0 +1,14 @@
+{
+  "phase0": "New moon",
+  "phase1": "Waxing crescent",
+  "phase2": "First quarter",
+  "phase3": "Waxing gibbous",
+  "phase4": "Full moon",
+  "phase5": "Waning gibbous",
+  "phase6": "Last quarter",
+  "phase7": "Waning crescent",
+  "light": "%1% illuminated",
+  "full": "Next full moon",
+  "new": "Next new moon",
+  "tooltip": "%1 · %2"
+}
